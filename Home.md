@@ -1,4 +1,4 @@
-# Welcome to the swood wiki!
+# Welcome to use swood!
 
 Getting started
 
