@@ -1,4 +1,4 @@
-# Welcome to use swood!
+# Swood Manual
 
 Getting started
 
